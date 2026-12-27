@@ -37,3 +37,21 @@ It provides useful tools for students.
 2. [Name 2]
 3. [Name 3]
 4. [Name 4]
+
+
+
+
+## Project Organization : COLLABORATION
+
+Student Toolbox is designed as a collection of useful
+tools for students, developed in the C programming language.
+
+Each function has a specific responsibility, making
+the program easier to understand and maintain.
+
+## Development
+
+GitHub is used to track project updates and manage
+the different contributions.
+
+collaborator1 (this account) wrote this.
