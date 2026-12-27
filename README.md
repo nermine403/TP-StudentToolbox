@@ -1,5 +1,5 @@
 
-# STUDENT TOOLBOX
+# STUDENT TOOLBOX (written in collaboration with [collaboratorrrrr])
 
 ## Project Description
 Student Toolbox is a multifunctional application
