@@ -2,7 +2,9 @@
 #include <stdio.h>
 #include <math.h>
 
-void calculator() {
+// Performs basic arithmetic operations.(collaborator 1 added this line )
+
+     calculator() {
     double a, b;
     int op;
 
@@ -28,7 +30,10 @@ void calculator() {
     }
 }
 
-void converter() {
+
+
+// Converts numbers between decimal and binary formats( added by collaborator)
+     converter() {
     int choice;
 
     printf("\n--- NUMBER CONVERTER ---\n");
@@ -79,7 +84,9 @@ void converter() {
     else printf("Invalid choice!\n");
 }
 
-void average() {
+
+// Calculates the weighted average of student grades.(added by collaborator)
+     average() {
     int n;
     double grade, coefficient;
     double total = 0, coefficients = 0;
@@ -109,7 +116,9 @@ void average() {
     printf("Your average: %.2lf\n", total / coefficients);
 }
 
-void timeConverter() {
+
+// Converts time values between hours, minutes and seconds.(added by collaboratorr)
+     timeConverter() {
     int choice;
     double value;
 
@@ -136,6 +145,9 @@ void timeConverter() {
     }
 }
 
+
+
+// Displays the main menu and manages user selections.(added by collaborator)
 int main() {
     int choice;
 
